@@ -1,0 +1,12 @@
+# Ignorar pastas de compilação do .NET em qualquer lugar do projeto
+**/bin/
+**/obj/
+
+# Ignorar arquivos de configuração do Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+
+# Ignorar arquivos do banco de dados local se houver
+*.mdf
+*.ldf
